@@ -1,14 +1,20 @@
 # GitDoc Pro
 
-Turns GitHub repositories into documentation: README, Dockerfile and CI/CD.
+Interface to generate documentation for GitHub repositories.
+
+**[Open the live demo](https://ghostland-dev.github.io/gemini-repo-scribe/)**
+
+![Screenshot of GitDoc Pro](docs/screenshot.png)
+
+The interface is in French. This is a front-end prototype: the names, figures and offers on its pages are sample data.
 
 ## Features
 
-- Repository analysis
-- Documentation generator
-- Dashboard
+- Repository dashboard
+- README, Dockerfile and CI generator
+- Pricing page
 
-## Tech Stack
+## Tech stack
 
 - Vite
 - React
@@ -18,7 +24,7 @@ Turns GitHub repositories into documentation: README, Dockerfile and CI/CD.
 - TanStack Query
 - React Router
 
-## Getting Started
+## Getting started
 
 ```bash
 git clone https://github.com/ghostland-dev/gemini-repo-scribe.git
@@ -33,15 +39,10 @@ Other scripts:
 - `npm run lint`: eslint .
 - `npm run preview`: vite preview
 
-## Deploy
-
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fghostland-dev%2Fgemini-repo-scribe)
-
-Click the button to deploy your own copy on Vercel in one step.
-
 ## Author
 
-**Ismail.M**, Software Engineer & DevOps
+**Ismail Mouyahada**, software and DevOps engineer
 
-- GitHub: [@ghostland-dev](https://github.com/ghostland-dev)
-- Website: [ismail-mouyahada.com](https://www.ismail-mouyahada.com)
+- [GitHub](https://github.com/ghostland-dev)
+- [LinkedIn](https://www.linkedin.com/in/ismail-mouyahada/)
+- [Website](https://www.ismail-mouyahada.com)
